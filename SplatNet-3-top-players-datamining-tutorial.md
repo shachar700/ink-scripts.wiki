@@ -40,6 +40,6 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 - Paste it in the Splatoon wiki
 
 ### Extra:
-Access SplatNet 2 on your PC: https://www.youtube.com/watch?v=H2Xznqa-bHs
+Video tutorial on how to access SplatNet 2 on your computer: https://www.youtube.com/watch?v=H2Xznqa-bHs
 
-Old tutorial on how to extract Splatfest data: https://youtu.be/Q0Vhr9eK7FM?si=h7xmO9oQPgE4Ctmz
+Old video tutorial on how to extract Splatfest data: https://youtu.be/Q0Vhr9eK7FM?si=h7xmO9oQPgE4Ctmz
