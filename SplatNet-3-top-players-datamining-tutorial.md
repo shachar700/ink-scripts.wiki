@@ -8,7 +8,7 @@ Download Git: https://git-scm.com/downloads
 ### s3s 
 https://github.com/frozenpandaman/s3s (Read sections: setup instructions and access browser)
 
-https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubleshoot guide about accessing the main menu of the app)
+https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubleshoot guide about accessing the main menu of the app, not necessary)
 
 ### Setup instructions 
 - Have python (coding language) and git (distribute & control system) installed on your computer.
