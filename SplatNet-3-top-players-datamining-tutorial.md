@@ -12,7 +12,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 
 ### Setup instructions 
 - Have python (coding language) and git (distribute & control system) installed on your computer.
-- Have access to SplatNet 3 on your computer. Check frozenpandaman/s3s "setup instructions" and "access the app on your browser" sections
+- (For Challenge data) Have access to SplatNet 3 on your computer. Check frozenpandaman/s3s "setup instructions" and "access the app on your browser" sections
 - Download the repository from the command line (macOS: Terminal; Windows: Command Prompt/PowerShell) by running `git clone https://github.com/shachar700/ink-scripts`.
 
 ### Extract Challenge Data
