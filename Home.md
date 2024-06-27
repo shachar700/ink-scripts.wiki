@@ -1,1 +1,1 @@
-Welcome to the ink-scripts wiki!
+- [SplatNet 3 top players datamining tutorial](https://github.com/shachar700/ink-scripts/wiki/SplatNet-3-top-players-datamining-tutorial)
