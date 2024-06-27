@@ -7,6 +7,7 @@ Download Git: https://git-scm.com/downloads
 
 ### s3s 
 https://github.com/frozenpandaman/s3s
+
 https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
 
 ### Setup instructions 
