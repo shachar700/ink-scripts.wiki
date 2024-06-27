@@ -17,7 +17,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 
 ### Extract Challenge Data
 - Save to your computer the raw data from SplatNet 3:
-  - Go to SplatNet 3 > Challenges > Season > Challenge > Rotation
+  - Go to SplatNet 3 > Challenge > Season > Challenge > Rotation
   - Click F12 to inspect the page
   - Go to the Network tab, select Fetch/XHR
   - Refresh the page
