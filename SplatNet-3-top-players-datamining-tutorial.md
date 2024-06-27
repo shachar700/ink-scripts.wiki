@@ -2,6 +2,7 @@
 
 ### Useful links:
 Download Python: https://www.python.org/downloads/
+
 Download Git: https://git-scm.com/downloads
 
 ### s3s 
@@ -39,4 +40,5 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
 
 ### Extra:
 Access SplatNet 2 on your PC: https://www.youtube.com/watch?v=H2Xznqa-bHs
+
 Old tutorial on how to extract Splatfest data: https://youtu.be/Q0Vhr9eK7FM?si=h7xmO9oQPgE4Ctmz
