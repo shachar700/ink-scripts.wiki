@@ -1,0 +1,42 @@
+# #SplatNet 3 top playerts datamining
+
+### Useful links:
+Download Python: https://www.python.org/downloads/
+Download Git: https://git-scm.com/downloads
+
+### s3s 
+https://github.com/frozenpandaman/s3s
+https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
+
+### Setup instructions 
+- Have python (coding language) and git (distribute & control system) installed in your computer.
+- Have access to SplatNet 3 on your computer. Check frozenpanda/s3s "setup instructions" and "access the app on your browser" sections
+- Clone this repository 
+
+### Extract Challenge Data
+- Save to your computer the raw data from SplatNet 3:
+-- Go to SplatNet 3 > Challenges > Season > Challenge > Rotation
+-- Click F12 to inspect the page
+-- Go to the Network tab, select Fetch/XHR
+-- Refresh the page
+-- Click the first graphql and check in the preview tab its content if it has the top players list.
+-- In the preview tab, copy the value from data into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
+- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt.
+- Select the json file you created
+- The script will run and create an output file in Downloads folder called "Challenge S01C01R01_out.txt"
+- Open the file and copy its values
+- Paste it in the Splatoon wiki
+
+### Extract Splatfest Data
+- Go to splatoon3.ink/data
+- download the raw data from the recent splatfests
+- run the script from the fest folder
+- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt.
+- Select the json file you saved
+- The script will run and create an output file in Downloads folder called "fest_output.txt" / "fest_jp_output.txt"
+- Open the file and copy its values
+- Paste it in the Splatoon wiki
+
+### Extra:
+Access SplatNet 2 on your PC: https://www.youtube.com/watch?v=H2Xznqa-bHs
+Old tutorial on how to extract Splatfest data: https://youtu.be/Q0Vhr9eK7FM?si=h7xmO9oQPgE4Ctmz
