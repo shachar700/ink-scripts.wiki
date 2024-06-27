@@ -23,7 +23,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
   - Refresh the page
   - Click the first graphql and check in the preview tab its content if it has the top players list.
   - In the preview tab, copy the value from data into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
-- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt.
+- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt and press enter.
 - Select the json file you created
 - The script will run and create an output file in Downloads folder called "Challenge S01C01R01_out.txt"
 - Open the file and copy its values
@@ -33,7 +33,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
 - Go to splatoon3.ink/data
 - download the raw data from the recent splatfests
 - run the script from the fest folder
-- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt.
+- Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt and press enter.
 - Select the json file you saved
 - The script will run and create an output file in Downloads folder called "fest_output.txt" / "fest_jp_output.txt"
 - Open the file and copy its values
