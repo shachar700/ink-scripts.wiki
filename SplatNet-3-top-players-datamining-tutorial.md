@@ -17,12 +17,12 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
 
 ### Extract Challenge Data
 - Save to your computer the raw data from SplatNet 3:
--- Go to SplatNet 3 > Challenges > Season > Challenge > Rotation
--- Click F12 to inspect the page
--- Go to the Network tab, select Fetch/XHR
--- Refresh the page
--- Click the first graphql and check in the preview tab its content if it has the top players list.
--- In the preview tab, copy the value from data into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
+* Go to SplatNet 3 > Challenges > Season > Challenge > Rotation
+* Click F12 to inspect the page
+* Go to the Network tab, select Fetch/XHR
+* Refresh the page
+* Click the first graphql and check in the preview tab its content if it has the top players list.
+* In the preview tab, copy the value from data into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
 - Run the script through IDE (integrated developemtn environment) OR drag the file to the command prompt.
 - Select the json file you created
 - The script will run and create an output file in Downloads folder called "Challenge S01C01R01_out.txt"
