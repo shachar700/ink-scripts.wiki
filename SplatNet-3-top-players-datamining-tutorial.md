@@ -25,7 +25,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
   - Click the first graphql and check in the preview tab its content if it has the top players list.
   - In the preview tab, right click on "data" in the first row and select copy value. 
   - Paste it into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
-- Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
+- Run the challenge script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
 - Select the json file you created
 - The script will run and create an output file in Downloads folder called "Challenge S01C01R01_out.txt"
 - Open the file and copy its text
@@ -43,11 +43,11 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 
 ### Extract X Battle Data
 - Go to [splatoon3.ink/data/xrank](https://splatoon3.ink/data/xrank)
-- download the raw data from the recent splatfests
-- run the script from the fest folder
+- download the data of the leaders and weapons
+- run the two scripts from the x battle folder
 - Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
 - Select the json file you saved
-- The script will run and create an output file in Downloads folder called "fest_output.txt" / "fest_jp_output.txt"
+- The script will run and create an output file in Downloads folder called "input_name_out.txt"
 - Open the file and copy its text
 - Paste it in the Splatoon wiki
 
