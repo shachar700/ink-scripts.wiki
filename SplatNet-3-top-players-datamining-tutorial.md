@@ -1,4 +1,4 @@
-# SplatNet 3 top playerts datamining
+# SplatNet 3 top players datamining
 
 ### Useful links:
 Download Python: https://www.python.org/downloads/
