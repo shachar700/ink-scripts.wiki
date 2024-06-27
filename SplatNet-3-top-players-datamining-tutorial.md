@@ -32,7 +32,17 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 - Paste it in the Splatoon wiki
 
 ### Extract Splatfest Data
-- Go to splatoon3.ink/data
+- Go to [splatoon3.ink/data](https://splatoon3.ink/data)
+- download the raw data from the recent splatfests
+- run the script from the fest folder
+- Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
+- Select the json file you saved
+- The script will run and create an output file in Downloads folder called "fest_output.txt" / "fest_jp_output.txt"
+- Open the file and copy its text
+- Paste it in the Splatoon wiki
+
+### Extract X Battle Data
+- Go to [splatoon3.ink/data/xrank](https://splatoon3.ink/data/xrank)
 - download the raw data from the recent splatfests
 - run the script from the fest folder
 - Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
