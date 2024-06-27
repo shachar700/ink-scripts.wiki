@@ -28,7 +28,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 - Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
 - Select the json file you created
 - The script will run and create an output file in Downloads folder called "Challenge S01C01R01_out.txt"
-- Open the file and copy its values
+- Open the file and copy its text
 - Paste it in the Splatoon wiki
 
 ### Extract Splatfest Data
@@ -38,7 +38,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 - Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
 - Select the json file you saved
 - The script will run and create an output file in Downloads folder called "fest_output.txt" / "fest_jp_output.txt"
-- Open the file and copy its values
+- Open the file and copy its text
 - Paste it in the Splatoon wiki
 
 ### Extra:
