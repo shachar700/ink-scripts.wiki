@@ -11,7 +11,7 @@ https://github.com/frozenpandaman/s3s
 https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3
 
 ### Setup instructions 
-- Have python (coding language) and git (distribute & control system) installed in your computer.
+- Have python (coding language) and git (distribute & control system) installed on your computer.
 - Have access to SplatNet 3 on your computer. Check frozenpanda/s3s "setup instructions" and "access the app on your browser" sections
 - Clone this repository 
 
