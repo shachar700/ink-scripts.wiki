@@ -22,7 +22,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
   - Click F12 to inspect the page
   - Go to the Network tab, select Fetch/XHR
   - Refresh the page
-  - Click the first graphql and check in the preview tab its content if it has the top players list.
+  - On Chrome, Click the first graphql and check in the preview tab its content if it has the top players list.
   - In the preview tab, right click on "data" in the first row and select copy value. 
   - Paste it into a txt file and save it as json format. Save the file as "Challenge S01C01R01.json"
 - Run the challenge script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
@@ -43,7 +43,7 @@ https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubl
 
 ### Extract X Battle Data
 - Go to [splatoon3.ink/data/xrank](https://splatoon3.ink/data/xrank)
-- download the data of the leaders and weapons
+- download the data of the leaderboards and weapons
 - run the two scripts from the x battle folder
 - Run the script through IDE (integrated development environment) OR drag the file to the command prompt and press enter.
 - Select the json file you saved
