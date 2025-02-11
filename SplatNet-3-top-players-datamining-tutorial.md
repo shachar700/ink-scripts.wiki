@@ -1,20 +1,12 @@
 # SplatNet 3 top players datamining
 
-### Useful links:
-Download Python: https://www.python.org/downloads/
-
-Download Git: https://git-scm.com/downloads
-
-### s3s 
-https://github.com/frozenpandaman/s3s (Read sections: setup instructions and access browser)
-
-https://github.com/frozenpandaman/s3s/wiki/in%E2%80%90browser-splatnet-3 (troubleshoot guide about accessing the main menu of the app)
-
-### Setup instructions 
-- Have python (coding language) and git (distribute & control system) installed on your computer.
-- (For Challenge data) Have access to SplatNet 3 on your computer. Check frozenpandaman/s3s "setup instructions" and "access the app on your browser" sections
+### Setup
+- Download and install [Python](https://www.python.org/downloads/) (coding language).
+- Download and install [Git](https://git-scm.com/downloads) (distribute & control system). 
+- (For Challenge data) Have access to SplatNet 3 on your computer. Check [frozenpandaman/s3s](https://github.com/frozenpandaman/s3s) "setup instructions" and "access the app on your browser" sections
 - Download the repository from the command line (macOS: Terminal; Windows: Command Prompt/PowerShell) by running `git clone https://github.com/shachar700/ink-scripts`.
 
+## Usage
 ### Extract Challenge Data
 - Save to your computer the raw data from SplatNet 3:
   - Go to SplatNet 3 (https://api.lp1.av5ja.srv.nintendo.net/)
