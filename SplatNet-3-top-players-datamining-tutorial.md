@@ -1,6 +1,7 @@
 ## Setup
 - Download and install [Python](https://www.python.org/downloads/) (coding language).
 - Download and install [Git](https://git-scm.com/downloads) (distribute & control system). 
+(Make sure to add them to PATH if you use a terminal)
 - (For Challenge data) Have access to SplatNet 3 on your computer. Check [frozenpandaman/s3s](https://github.com/frozenpandaman/s3s) "setup instructions" and "access the app on your browser" sections
 - Download the repository from the command line (macOS: Terminal; Windows: Command Prompt/PowerShell) by running `git clone https://github.com/shachar700/ink-scripts`.
 
