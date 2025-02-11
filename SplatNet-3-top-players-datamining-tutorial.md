@@ -1,6 +1,4 @@
-# SplatNet 3 top players datamining
-
-### Setup
+## Setup
 - Download and install [Python](https://www.python.org/downloads/) (coding language).
 - Download and install [Git](https://git-scm.com/downloads) (distribute & control system). 
 - (For Challenge data) Have access to SplatNet 3 on your computer. Check [frozenpandaman/s3s](https://github.com/frozenpandaman/s3s) "setup instructions" and "access the app on your browser" sections
